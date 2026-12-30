@@ -19,7 +19,7 @@
   </picture>
 </a></p>
 
-**Скачать демо**　[Ko'p Shop](https://github.com/F45M/kop-shop/archive/refs/heads/main.zip) · [Ayvon](https://github.com/F45M/ayvon/archive/refs/heads/main.zip) · [Boshqaruv](https://github.com/F45M/boshqaruv/archive/refs/heads/main.zip)
+**Скачать проекты**　[Ko'p Shop](https://github.com/F45M/kop-shop/archive/refs/heads/main.zip) · [Ayvon](https://github.com/F45M/ayvon/archive/refs/heads/main.zip) · [Boshqaruv](https://github.com/F45M/boshqaruv/archive/refs/heads/main.zip)
 
 ## Приложения и инструменты
 
